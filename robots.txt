@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://favouratane-ella.github.io/nuellaalways/sitemap.xml

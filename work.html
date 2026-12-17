@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Work | Nuella, UGC creator</title>
+<meta name="description" content="Selected UGC videos and product photography by Nuella: talking-head reviews, voice-overs, tutorials and unboxings.">
+<link rel="canonical" href="https://favouratane-ella.github.io/nuellaalways/work.html">
+<meta name="theme-color" content="#F6F0E8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nuella">
+<meta property="og:title" content="Work | Nuella, UGC creator">
+<meta property="og:description" content="UGC creator in Lagos. Reviews, voice-overs, tutorials and unboxings for beauty, tech and everyday products.">
+<meta property="og:url" content="https://favouratane-ella.github.io/nuellaalways/work.html">
+<meta property="og:image" content="https://favouratane-ella.github.io/nuellaalways/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nuella | I make products make sense">
+<meta name="twitter:description" content="UGC creator in Lagos. Reviews, voice-overs, tutorials and unboxings.">
+<meta name="twitter:image" content="https://favouratane-ella.github.io/nuellaalways/og-image.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Nuella","jobTitle":"UGC creator","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"url":"https://favouratane-ella.github.io/nuellaalways/","sameAs":["https://www.tiktok.com/@nuellaalways","https://www.instagram.com/nuellaalways/"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <a class="logo" href="index.html" aria-label="Nuella, home">nuella<span>.</span></a>
+  <nav class="nav__links" id="navlinks" aria-label="Main">
+    <a href="index.html#about">About</a>
+    <a href="work.html" aria-current="page">Work</a>
+    <a href="services.html">What I create</a>
+    <a href="contact.html#faq">FAQ</a>
+    <a class="btn btn--small" href="contact.html">Work with me</a>
+  </nav>
+  <button class="nav__toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Open menu"><span></span><span></span></button>
+</header>
+
+<main id="main">
+<section class="work" id="work" aria-labelledby="work-title">
+  <div class="work__head">
+    <p class="eyebrow eyebrow--light reveal">Selected work</p>
+    <h1 id="work-title" class="h2 h2--light reveal">Every video has <em>a job to do.</em></h1>
+    <p class="work__lede reveal">Open any piece to see the hook, the approach and who it's for. Every piece is labelled honestly. Sample work means I made it myself, not on commission.</p>
+  </div>
+  <div class="filters reveal" role="toolbar" aria-label="Filter work by category or format" id="filters"></div>
+  <ol class="grid" id="grid" aria-live="polite"></ol>
+
+  <div class="photos" aria-labelledby="photos-title">
+    <div class="photos__head">
+      <h3 id="photos-title" class="h3 h3--light">Product photography</h3>
+      <p>Stills from the same shoots, ready for product pages and carousels.</p>
+    </div>
+    <div class="photos__strip" id="photos" tabindex="0" aria-label="Product photos, scroll sideways"></div>
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="closing-title">
+  <p class="eyebrow eyebrow--light">Your product, my room, my light</p>
+  <h2 id="closing-title" class="closing__title">Let's make your product <em>make sense.</em></h2>
+  <div class="closing__cta">
+    <a class="btn btn--pink btn--big" href="contact.html">Work with me</a>
+    <a class="link-arrow link-arrow--light" data-email href="#">Email me</a>
+  </div>
+  <ul class="closing__social">
+    <li><a data-social="tiktok" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tiktok"/></svg>TikTok</a></li>
+    <li><a data-social="instagram" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="foot">
+  <p>&copy; <span id="year">2026</span> Nuella. Videos and photos are my own work. Brand names shown belong to their owners; pieces marked sample work were not commissioned.</p>
+  <a href="#top">Back to top &uarr;</a>
+</footer>
+
+<!-- Video viewer -->
+<dialog class="viewer" id="viewer" aria-labelledby="viewerTitle">
+  <div class="viewer__inner">
+    <button class="viewer__close" id="viewerClose" aria-label="Close video">&times;</button>
+    <div class="viewer__media" id="viewerMedia"></div>
+    <div class="viewer__info">
+      <p class="viewer__meta" id="viewerMeta"></p>
+      <h3 class="viewer__title" id="viewerTitle"></h3>
+      <p class="viewer__product" id="viewerProduct"></p>
+      <p class="viewer__summary" id="viewerSummary"></p>
+      <dl class="viewer__notes" id="viewerNotes"></dl>
+      <div class="viewer__nav"><button class="link-arrow link-arrow--back" id="prevItem">Previous</button><button class="link-arrow" id="nextItem">Next</button></div>
+    </div>
+  </div>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.3V6.6a4.5 4.5 0 0 1-4.4-4.6Z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm4.9-8.9a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2ZM12 3.6c2.7 0 3 0 4.1.1 2.7.1 4 1.4 4.1 4.1.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c-.1 2.7-1.4 4-4.1 4.1-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-2.7-.1-4-1.4-4.1-4.1C3.7 15 3.6 14.7 3.6 12s0-3 .1-4.1c.1-2.7 1.4-4 4.1-4.1 1.1-.1 1.4-.1 4.2-.1ZM12 2C9.3 2 8.9 2 7.9 2.1 4.2 2.2 2.2 4.2 2.1 7.9 2 8.9 2 9.3 2 12s0 3.1.1 4.1c.2 3.7 2.2 5.7 5.8 5.8 1 .1 1.4.1 4.1.1s3.1 0 4.1-.1c3.7-.2 5.7-2.2 5.8-5.8.1-1 .1-1.4.1-4.1s0-3.1-.1-4.1c-.2-3.7-2.2-5.7-5.8-5.8C15.1 2 14.7 2 12 2Z"/></symbol>
+</svg>
+
+<noscript><p class="noscript">This site needs JavaScript for the videos and form. You can still email me at atane.favvy1 [at] gmail.com.</p></noscript>
+<script src="assets/content.js"></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
